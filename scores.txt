@@ -1,0 +1,10 @@
+
+hannah,Wins:31,Losses:25,Ties:7
+,Wins:3,Losses:0,Ties:0
+jon,Wins:15,Losses:15,Ties:4
+alexis,Wins:2,Losses:1,Ties:0
+alex,Wins:1,Losses:0,Ties:0
+abraham,Wins:1,Losses:1,Ties:0
+joemamma,Wins:3,Losses:1,Ties:0
+kale,Wins:4,Losses:0,Ties:3
+chase,Wins:2,Losses:1,Ties:0
